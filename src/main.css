@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+.box {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.box.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.btn {
+    @apply p-4 cursor-pointer rounded-3xl bg-linear-to-r from-red-500 to-blue-500
+    hover:to-gray-800 transition-colors duration-300 text-white font-semibold text-lg
+}
+
+.curtainAnim {
+    @apply transition-transform duration-950
+}
+
+.imageFresh {
+    @apply bg-no-repeat bg-cover bg-center
+}
+
+.heightCard {
+    @apply h-200
+}
+
+.stripe {
+    transform: none !important;
+    filter: none !important;
+    will-change: clip-path;
+}
+
+body {
+    @apply bg-black
+}
