@@ -29,7 +29,7 @@ export default {
 
             if (!isMany) {
                 wordDiv = document.createElement('span')
-                wordDiv.style.display = 'inline-block'
+                wordDiv.style.display = 'inlineve-block'
                 wordDiv.textContent = word
             }
 
